@@ -1,0 +1,23 @@
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Mookie Katigbak Lacuesta</title>
+    <link rel="stylesheet" href="styles_BORSA1.css" />
+  </head>
+
+  <body>
+    <center>
+      <div class="images">
+        <a href="bread.html" ><img src="../images/mookielacuesta/bread.png" /> </a>
+        <a href="moth.html" ><img src="../images/mookielacuesta/moth.png" /></a>
+      </div>
+    </center>
+  </body>
+
+  <script>
+    let images = document.querySelector(".images");
+    for (let i = images.children.length; i >= 0; i--) {
+      images.appendChild(images.children[(Math.random() * i) | 0]);
+    }
+  </script>
+</html>

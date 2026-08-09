@@ -1,0 +1,24 @@
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Dominique De Groen</title>
+    <link rel="stylesheet" href="styles_BORSA1.css" />
+  </head>
+
+  <body>
+    <center>
+      <div class="images">
+        <a href="headphones.html" ><img src="../images/dominiquedegroen/headphones.png" /> </a>
+        <a href="ice.html" ><img src="../images/dominiquedegroen/ice.png" /></a>
+        <a href="microscope.html" ><img src="../images/dominiquedegroen/microscope.png" /></a>
+      </div>
+    </center>
+  </body>
+
+  <script>
+    let images = document.querySelector(".images");
+    for (let i = images.children.length; i >= 0; i--) {
+      images.appendChild(images.children[(Math.random() * i) | 0]);
+    }
+  </script>
+</html>

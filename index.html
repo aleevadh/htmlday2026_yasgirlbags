@@ -1,0 +1,32 @@
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>yas girl</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <center>
+      <h1>YOUR GIRLY OBJECTS, YOUR GIRLY POETIC</h1>
+      <br />
+      <br />
+      <div class="images">
+       <a href="sylviaplath/sylviaplath.html"> <img src="images/sylviaplath.png" /></a>
+         <a href="warsanshire/warsanshire.html"> <img src="images/warsanshire.png" /></a>
+        <a href="mookielacuesta/mookielacuesta.html"> <img src="images/mookielacuesta.png" /></a>
+        <a href="samiranegrouche/samiranegrouche.html"> <img src="images/samiranegrouche.png" /></a>
+        <a href="fionabenson/fionabenson.html"> <img src="images/fionabenson.png" /></a>
+         <a href="victoriachang/victoriachang.html"><img src="images/victoriachang.png" /></a>
+         <a href="evasnorradottir/evasnorradottir.html"><img src="images/evasnorradottir.png" /></a>
+         <a href="dominiquedegroen/dominiquedegroen.html"><img src="images/dominiquedegroen.png" /></a>
+      </div>
+    </center>
+  </body>
+
+  <script>
+    let images = document.querySelector(".images");
+    for (let i = images.children.length; i >= 0; i--) {
+      images.appendChild(images.children[(Math.random() * i) | 0]);
+    }
+  </script>
+</html>

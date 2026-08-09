@@ -1,0 +1,23 @@
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Eva Run Snorradottir</title>
+    <link rel="stylesheet" href="styles_BORSA1.css" />
+  </head>
+
+  <body>
+    <center>
+      <div class="images">
+        <a href="condom.html" ><img src="../images/evasnorradottir/condom.png" /> </a>
+        <a href="sweater.html" ><img src="../images/evasnorradottir/sweater.png" /></a>
+      </div>
+    </center>
+  </body>
+
+  <script>
+    let images = document.querySelector(".images");
+    for (let i = images.children.length; i >= 0; i--) {
+      images.appendChild(images.children[(Math.random() * i) | 0]);
+    }
+  </script>
+</html>

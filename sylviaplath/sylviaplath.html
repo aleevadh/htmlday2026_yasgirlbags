@@ -1,0 +1,24 @@
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sylvia Plath</title>
+    <link rel="stylesheet" href="styles_BORSA1.css" />
+  </head>
+
+  <body>
+    <center>
+      <div class="images">
+        <a href="candlepoem.html" ><img src="../images/sylviaplath/CANDLE.png" /> </a>
+        <a href="belljarpoem.html" ><img src="../images/sylviaplath/BELLJAR.png" /></a>
+        <a href="sleeping.html" ><img src="../images/sylviaplath/SLEEPINGPILLS.png" /></a>
+      </div>
+    </center>
+  </body>
+
+  <script>
+    let images = document.querySelector(".images");
+    for (let i = images.children.length; i >= 0; i--) {
+      images.appendChild(images.children[(Math.random() * i) | 0]);
+    }
+  </script>
+</html>

@@ -1,0 +1,24 @@
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Warsan Shire</title>
+    <link rel="stylesheet" href="styles_BORSA1.css" />
+  </head>
+
+  <body>
+    <center>
+      <div class="images">
+        <a href="keys.html" ><img src="../images/warsanshire/keys.png" /> </a>
+        <a href="mirror.html"><img src="../images/warsanshire/mirror.png" /></a>
+        <a href="softheart.html"><img src="../images/warsanshire/softheart.png" /></a>
+      </div>
+    </center>
+  </body>
+
+  <script>
+    let images = document.querySelector(".images");
+    for (let i = images.children.length; i >= 0; i--) {
+      images.appendChild(images.children[(Math.random() * i) | 0]);
+    }
+  </script>
+</html>
